@@ -1,0 +1,11 @@
+<mat-toolbar>
+  <span>My Application</span>
+</mat-toolbar>
+<!-- The AG Grid component -->
+<ag-grid-angular
+  class="ag-theme-material"
+  style="width: 100%; height: 400px"
+  [rowData]="rowData"
+  [columnDefs]="colDefs"
+  (gridReady)="onGridReady($event)"
+></ag-grid-angular>
